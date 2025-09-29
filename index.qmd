@@ -1,5 +1,5 @@
 ---
-title: "Data-driven insights into healthcare acquired infections: two case studies"
+title: "When procrastination leads to innovation"
 author: Michael Lydeamore
 date: today
 format:
